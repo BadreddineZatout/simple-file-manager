@@ -1,0 +1,34 @@
+ Full-Stack Coding Challenge: "Simple File Manager" 
+Objective 
+Build a secure file management system where authenticated users can upload, list, download, and 
+delete their own files via a modern Vue 3 frontend and a Laravel API backend. 
+ 
+🧩 Requirements  
+1. Core Features 
+🔐 1. Authentication 
+• User registration, login, and logout 
+• Each user manages only their own files 
+📤 2. File Upload 
+• Allow single or multiple file uploads (max 5 files per request) 
+• Accept only: PDF, DOCX, PNG, JPG, ODT 
+📄 3. File Listing 
+• Paginated list of uploaded files 
+• Display: file name, size, type, and upload date 
+• Option to search files by name. (optional) 
+⚙️ 4. File Actions 
+• Download: Download the file 
+• Delete: Remove the file (with confirmation) 
+🐳 Docker Setup 
+• Include a working docker-compose.yml file to run the Laravel project. 
+🧑‍💻 Tech & Structure 
+• Php (Laravel 11+ preferably). 
+• Use Git for version control throughout the challenge. 
+• Host your code in a GitHub repository. 
+✅ Deliverables 
+• Public or private GitHub repository containing: 
+   
+ 
+o Full source code. 
+o README.md with: 
+▪ Setup instructions. 
+▪ Description of your architecture choices. (Optional)

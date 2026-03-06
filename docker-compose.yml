@@ -1,0 +1,25 @@
+services:
+  api:
+    build:
+      context: ./api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./api/storage:/var/www/html/storage
+      - ./api/database:/var/www/html/database
+    env_file:
+      - ./api/.env
+    environment:
+      APP_URL: http://localhost:8000
+
+  web:
+    build:
+      context: ./web
+    ports:
+      - "5173:5173"
+    env_file:
+      - ./web/.env
+    environment:
+      VITE_API_PROXY_TARGET: http://api:8000
+    depends_on:
+      - api
